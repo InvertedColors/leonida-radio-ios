@@ -1,0 +1,2312 @@
+[
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_000.opus",
+    "nextTrackID": 1655
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_001.opus",
+    "previousTrackID": 1717
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_002.opus",
+    "previousTrackID": 1684
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_003.opus",
+    "nextTrackID": 1605
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_005.opus",
+    "nextTrackID": 1777
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_006.opus",
+    "nextTrackID": 1617
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_008.opus",
+    "nextTrackID": 1733
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_009.opus",
+    "previousTrackID": 1670
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_011.opus",
+    "nextTrackID": 1743
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_013.opus",
+    "nextTrackID": 1767
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_014.opus",
+    "nextTrackID": 1790
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_015.opus",
+    "previousTrackID": 1613
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_016.opus",
+    "beforeCommercials": true
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_017.opus",
+    "nextTrackID": 1734
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_018.opus",
+    "nextTrackID": 1686
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_019.opus",
+    "nextTrackID": 1686
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_020.opus",
+    "beforeCommercials": true
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_022.opus",
+    "nextTrackID": 1646
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_024.opus",
+    "previousTrackID": 1723
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_026.opus",
+    "nextTrackID": 1601
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_028.opus",
+    "nextTrackID": 1614
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_029.opus",
+    "nextTrackID": 1688
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_030.opus",
+    "nextTrackID": 1609
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_033.opus",
+    "previousTrackID": 1674
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_036.opus",
+    "nextTrackID": 1660
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_038.opus",
+    "beforeCommercials": true
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_039.opus",
+    "nextTrackID": 1662
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_040.opus",
+    "beforeCommercials": true
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_042.opus",
+    "nextTrackID": 1670
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_045.opus",
+    "previousTrackID": 1648
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_046.opus",
+    "previousTrackID": 1733
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_047.opus",
+    "previousTrackID": 1610
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_048.opus",
+    "nextTrackID": 1703
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_051.opus",
+    "previousTrackID": 1703
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_053.opus",
+    "previousTrackID": 1605
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_054.opus",
+    "previousTrackID": 1706
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_055.opus",
+    "nextTrackID": 1605
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_056.opus",
+    "previousTrackID": 1612
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_057.opus",
+    "previousTrackID": 1734
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_058.opus",
+    "nextTrackID": 1602
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_059.opus",
+    "nextTrackID": 1612
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_060.opus",
+    "nextTrackID": 1723
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_062.opus",
+    "nextTrackID": 1678
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_063.opus",
+    "nextTrackID": 1601
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_064.opus",
+    "nextTrackID": 1699
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_066.opus",
+    "nextTrackID": 1611
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_067.opus",
+    "nextTrackID": 1717
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_068.opus",
+    "previousTrackID": 1728
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_069.opus",
+    "previousTrackID": 1609
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_071.opus",
+    "previousTrackID": 1605
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_072.opus",
+    "previousTrackID": 1699
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_074.opus",
+    "nextTrackID": 1777
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_075.opus",
+    "previousTrackID": 1619
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_076.opus",
+    "previousTrackID": 1602
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_077.opus",
+    "previousTrackID": 1614
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_078.opus",
+    "nextTrackID": 1616
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_079.opus",
+    "nextTrackID": 1756
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_080.opus",
+    "previousTrackID": 1679
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_081.opus",
+    "nextTrackID": 1663
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_082.opus",
+    "beforeCommercials": true
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_083.opus",
+    "nextTrackID": 1684
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_084.opus",
+    "previousTrackID": 1765
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_085.opus",
+    "nextTrackID": 1647
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_086.opus",
+    "previousTrackID": 1743
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_087.opus",
+    "previousTrackID": 1663
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_088.opus",
+    "nextTrackID": 1654
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_090.opus",
+    "nextTrackID": 1628
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_091.opus",
+    "nextTrackID": 1677
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_093.opus",
+    "previousTrackID": 1690
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_095.opus",
+    "previousTrackID": 1653
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_096.opus",
+    "nextTrackID": 1646
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_097.opus",
+    "beforeCommercials": true
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_098.opus",
+    "previousTrackID": 1654
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_099.opus",
+    "previousTrackID": 1660
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_100.opus",
+    "previousTrackID": 1613
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_101.opus",
+    "previousTrackID": 1605
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_102.opus",
+    "nextTrackID": 1690
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_103.opus",
+    "previousTrackID": 1767
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_106.opus",
+    "previousTrackID": 1756
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_108.opus",
+    "beforeCommercials": true
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_109.opus",
+    "nextTrackID": 1728
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_110.opus",
+    "nextTrackID": 1619
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_112.opus",
+    "nextTrackID": 1688
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_113.opus",
+    "nextTrackID": 1648
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_114.opus",
+    "previousTrackID": 1611
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_115.opus",
+    "nextTrackID": 1761
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_116.opus",
+    "nextTrackID": 1605
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_117.opus",
+    "nextTrackID": 1628
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_118.opus",
+    "previousTrackID": 1647
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_119.opus",
+    "previousTrackID": 1677
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_120.opus",
+    "beforeCommercials": true
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_121.opus",
+    "nextTrackID": 1765
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_122.opus",
+    "nextTrackID": 1679
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_124.opus",
+    "nextTrackID": 1706
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_125.opus",
+    "nextTrackID": 1635
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_127.opus",
+    "previousTrackID": 1635
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_128.opus",
+    "previousTrackID": 1680
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_129.opus",
+    "nextTrackID": 1610
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_131.opus",
+    "previousTrackID": 1632
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_132.opus",
+    "nextTrackID": 1655
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_133.opus",
+    "nextTrackID": 1653
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_135.opus",
+    "previousTrackID": 1692
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_137.opus",
+    "nextTrackID": 1692
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_138.opus",
+    "nextTrackID": 1662
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_139.opus",
+    "nextTrackID": 1616
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_140.opus",
+    "previousTrackID": 1761
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_141.opus",
+    "nextTrackID": 1790
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_142.opus",
+    "previousTrackID": 1608
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_143.opus",
+    "nextTrackID": 1634
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_144.opus",
+    "previousTrackID": 1634
+  },
+  {
+    "station": "st_24b045000",
+    "clip": "stations/st_24b045000/dj_general/dj_general_145.opus",
+    "nextTrackID": 1608
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_000.opus",
+    "nextTrackID": 1101
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_001.opus",
+    "previousTrackID": 1110
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_003.opus",
+    "beforeCommercials": true
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_004.opus",
+    "previousTrackID": 1108
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_006.opus",
+    "nextTrackID": 1127
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_007.opus",
+    "nextTrackID": 1113
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_008.opus",
+    "nextTrackID": 1106
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_009.opus",
+    "beforeCommercials": true
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_011.opus",
+    "nextTrackID": 1101
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_014.opus",
+    "nextTrackID": 1106
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_015.opus",
+    "previousTrackID": 1117
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_016.opus",
+    "nextTrackID": 1111
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_018.opus",
+    "nextTrackID": 1108
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_021.opus",
+    "nextTrackID": 1126
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_023.opus",
+    "beforeCommercials": true
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_024.opus",
+    "nextTrackID": 1107
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_027.opus",
+    "nextTrackID": 1127
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_030.opus",
+    "nextTrackID": 1103
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_031.opus",
+    "nextTrackID": 1110
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_033.opus",
+    "previousTrackID": 1120
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_034.opus",
+    "previousTrackID": 1113
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_035.opus",
+    "nextTrackID": 1111
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_036.opus",
+    "nextTrackID": 1120
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_038.opus",
+    "nextTrackID": 1118
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_039.opus",
+    "nextTrackID": 1107
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_040.opus",
+    "nextTrackID": 1116
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_042.opus",
+    "previousTrackID": 1127
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_043.opus",
+    "nextTrackID": 1117
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_044.opus",
+    "previousTrackID": 1109
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_046.opus",
+    "nextTrackID": 1109
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_047.opus",
+    "nextTrackID": 1113
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_048.opus",
+    "beforeCommercials": true
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_049.opus",
+    "nextTrackID": 1103
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_050.opus",
+    "nextTrackID": 1111
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_051.opus",
+    "nextTrackID": 1101
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_055.opus",
+    "nextTrackID": 1124
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_056.opus",
+    "nextTrackID": 1126
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_058.opus",
+    "nextTrackID": 1120
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_062.opus",
+    "nextTrackID": 1108
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_063.opus",
+    "previousTrackID": 1107
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_064.opus",
+    "previousTrackID": 1116
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_065.opus",
+    "previousTrackID": 1110
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_066.opus",
+    "previousTrackID": 1103
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_067.opus",
+    "previousTrackID": 1118
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_068.opus",
+    "beforeCommercials": true
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_070.opus",
+    "previousTrackID": 1109
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_071.opus",
+    "nextTrackID": 1118
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_075.opus",
+    "previousTrackID": 1117
+  },
+  {
+    "station": "st_1ac875000",
+    "clip": "stations/st_1ac875000/dj_general/dj_general_076.opus",
+    "nextTrackID": 1124
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_000.opus",
+    "nextTrackID": 4030
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_001.opus",
+    "previousTrackID": 4013
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_003.opus",
+    "nextTrackID": 4051
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_006.opus",
+    "beforeCommercials": true
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_008.opus",
+    "previousTrackID": 4020
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_010.opus",
+    "nextTrackID": 4023
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_011.opus",
+    "nextTrackID": 4034
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_017.opus",
+    "nextTrackID": 4049
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_020.opus",
+    "previousTrackID": 4010
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_024.opus",
+    "nextTrackID": 4020
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_028.opus",
+    "nextTrackID": 4041
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_030.opus",
+    "nextTrackID": 4017
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_031.opus",
+    "nextTrackID": 4001
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_034.opus",
+    "nextTrackID": 4037
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_035.opus",
+    "previousTrackID": 4035
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_036.opus",
+    "nextTrackID": 4008
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_037.opus",
+    "nextTrackID": 4015
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_041.opus",
+    "nextTrackID": 4013
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_043.opus",
+    "nextTrackID": 4006
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_045.opus",
+    "previousTrackID": 4029
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_046.opus",
+    "previousTrackID": 4051
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_047.opus",
+    "previousTrackID": 4047
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_048.opus",
+    "nextTrackID": 4044
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_049.opus",
+    "nextTrackID": 4047
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_050.opus",
+    "beforeCommercials": true
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_052.opus",
+    "previousTrackID": 4015
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_053.opus",
+    "previousTrackID": 4026
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_054.opus",
+    "previousTrackID": 4043
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_056.opus",
+    "previousTrackID": 4028
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_058.opus",
+    "nextTrackID": 4030
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_059.opus",
+    "nextTrackID": 4037
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_061.opus",
+    "nextTrackID": 4033
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_062.opus",
+    "previousTrackID": 4001
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_063.opus",
+    "beforeCommercials": true
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_064.opus",
+    "previousTrackID": 4048
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_065.opus",
+    "previousTrackID": 4023
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_066.opus",
+    "nextTrackID": 4043
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_067.opus",
+    "previousTrackID": 4017
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_068.opus",
+    "nextTrackID": 4026
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_070.opus",
+    "nextTrackID": 4049
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_071.opus",
+    "previousTrackID": 4033
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_072.opus",
+    "previousTrackID": 4044
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_073.opus",
+    "previousTrackID": 4045
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_076.opus",
+    "previousTrackID": 4041
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_077.opus",
+    "nextTrackID": 4010
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_078.opus",
+    "previousTrackID": 4019
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_080.opus",
+    "beforeCommercials": true
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_082.opus",
+    "nextTrackID": 4028
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_083.opus",
+    "previousTrackID": 4008
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_085.opus",
+    "nextTrackID": 4029
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_086.opus",
+    "nextTrackID": 4048
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_090.opus",
+    "nextTrackID": 4019
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_091.opus",
+    "nextTrackID": 4006
+  },
+  {
+    "station": "st_13b66d000",
+    "clip": "stations/st_13b66d000/dj_general/dj_general_092.opus",
+    "nextTrackID": 4035
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_000.opus",
+    "nextTrackID": 8051
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_001.opus",
+    "previousTrackID": 8011
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_002.opus",
+    "nextTrackID": 8003
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_003.opus",
+    "previousTrackID": 8028
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_004.opus",
+    "previousTrackID": 8003
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_005.opus",
+    "nextTrackID": 8017
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_007.opus",
+    "previousTrackID": 8016
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_008.opus",
+    "nextTrackID": 8028
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_010.opus",
+    "nextTrackID": 8003
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_011.opus",
+    "nextTrackID": 8011
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_012.opus",
+    "nextTrackID": 8016
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_013.opus",
+    "nextTrackID": 8007
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_015.opus",
+    "previousTrackID": 8051
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_016.opus",
+    "nextTrackID": 8035
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_017.opus",
+    "previousTrackID": 8006
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_018.opus",
+    "nextTrackID": 8004
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_019.opus",
+    "beforeCommercials": true
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_020.opus",
+    "previousTrackID": 8004
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_021.opus",
+    "previousTrackID": 8029
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_022.opus",
+    "nextTrackID": 8023
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_023.opus",
+    "nextTrackID": 8010
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_024.opus",
+    "nextTrackID": 8006
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_026.opus",
+    "beforeCommercials": true
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_027.opus",
+    "nextTrackID": 8024
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_028.opus",
+    "previousTrackID": 8003
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_030.opus",
+    "nextTrackID": 8016
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_033.opus",
+    "nextTrackID": 8051
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_034.opus",
+    "previousTrackID": 8004
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_035.opus",
+    "nextTrackID": 8005
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_036.opus",
+    "nextTrackID": 8025
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_038.opus",
+    "nextTrackID": 8021
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_039.opus",
+    "previousTrackID": 8033
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_041.opus",
+    "previousTrackID": 8017
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_042.opus",
+    "previousTrackID": 8035
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_043.opus",
+    "nextTrackID": 8032
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_045.opus",
+    "previousTrackID": 8051
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_046.opus",
+    "nextTrackID": 8020
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_047.opus",
+    "previousTrackID": 8006
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_049.opus",
+    "nextTrackID": 8028
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_052.opus",
+    "nextTrackID": 8008
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_053.opus",
+    "nextTrackID": 8026
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_055.opus",
+    "beforeCommercials": true
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_057.opus",
+    "previousTrackID": 8022
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_058.opus",
+    "beforeCommercials": true
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_059.opus",
+    "previousTrackID": 8023
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_061.opus",
+    "nextTrackID": 8033
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_062.opus",
+    "nextTrackID": 8032
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_066.opus",
+    "previousTrackID": 8024
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_068.opus",
+    "nextTrackID": 8017
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_069.opus",
+    "previousTrackID": 8006
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_070.opus",
+    "previousTrackID": 8016
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_071.opus",
+    "previousTrackID": 8017
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_072.opus",
+    "previousTrackID": 8008
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_073.opus",
+    "previousTrackID": 8032
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_074.opus",
+    "nextTrackID": 8006
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_076.opus",
+    "previousTrackID": 8033
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_077.opus",
+    "nextTrackID": 8011
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_079.opus",
+    "nextTrackID": 8003
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_080.opus",
+    "previousTrackID": 8021
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_081.opus",
+    "previousTrackID": 8035
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_084.opus",
+    "previousTrackID": 8020
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_085.opus",
+    "previousTrackID": 8010
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_086.opus",
+    "nextTrackID": 8029
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_087.opus",
+    "nextTrackID": 8008
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_088.opus",
+    "nextTrackID": 8010
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_089.opus",
+    "previousTrackID": 8025
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_090.opus",
+    "nextTrackID": 8011
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_091.opus",
+    "nextTrackID": 8021
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_092.opus",
+    "nextTrackID": 8010
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_095.opus",
+    "previousTrackID": 8016
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_097.opus",
+    "previousTrackID": 8051
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_098.opus",
+    "nextTrackID": 8006
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_099.opus",
+    "previousTrackID": 8011
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_100.opus",
+    "previousTrackID": 8008
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_101.opus",
+    "nextTrackID": 8007
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_102.opus",
+    "nextTrackID": 8033
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_103.opus",
+    "nextTrackID": 8035
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_106.opus",
+    "previousTrackID": 8003
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_107.opus",
+    "previousTrackID": 8004
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_108.opus",
+    "nextTrackID": 8017
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_109.opus",
+    "nextTrackID": 8025
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_111.opus",
+    "nextTrackID": 8017
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_112.opus",
+    "nextTrackID": 8022
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_113.opus",
+    "previousTrackID": 8029
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_114.opus",
+    "nextTrackID": 8033
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_117.opus",
+    "nextTrackID": 8004
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_118.opus",
+    "nextTrackID": 8035
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_119.opus",
+    "beforeCommercials": true
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_120.opus",
+    "previousTrackID": 8004
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_121.opus",
+    "nextTrackID": 8023
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_122.opus",
+    "nextTrackID": 8007
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_123.opus",
+    "nextTrackID": 8029
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_124.opus",
+    "nextTrackID": 8026
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_125.opus",
+    "nextTrackID": 8022
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_126.opus",
+    "nextTrackID": 8016
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_127.opus",
+    "nextTrackID": 8011
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_129.opus",
+    "previousTrackID": 8003
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_130.opus",
+    "nextTrackID": 8005
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_131.opus",
+    "nextTrackID": 8005
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_132.opus",
+    "previousTrackID": 8006
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_135.opus",
+    "nextTrackID": 8033
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_136.opus",
+    "nextTrackID": 8032
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_137.opus",
+    "nextTrackID": 8051
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_138.opus",
+    "previousTrackID": 8024
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_139.opus",
+    "nextTrackID": 8024
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_140.opus",
+    "previousTrackID": 8008
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_141.opus",
+    "previousTrackID": 8006
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_142.opus",
+    "nextTrackID": 8026
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_143.opus",
+    "nextTrackID": 8032
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_144.opus",
+    "nextTrackID": 8020
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_145.opus",
+    "nextTrackID": 8004
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_146.opus",
+    "previousTrackID": 8032
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_147.opus",
+    "nextTrackID": 8010
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_148.opus",
+    "previousTrackID": 8017
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_149.opus",
+    "previousTrackID": 8021
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_150.opus",
+    "previousTrackID": 8033
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_151.opus",
+    "previousTrackID": 8055
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_152.opus",
+    "nextTrackID": 8003
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_153.opus",
+    "previousTrackID": 8006
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_154.opus",
+    "beforeCommercials": true
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_157.opus",
+    "previousTrackID": 8010
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_158.opus",
+    "nextTrackID": 8008
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_160.opus",
+    "previousTrackID": 8022
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_161.opus",
+    "previousTrackID": 8023
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_162.opus",
+    "previousTrackID": 8025
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_163.opus",
+    "nextTrackID": 8017
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_164.opus",
+    "nextTrackID": 8006
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_165.opus",
+    "previousTrackID": 8020
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_166.opus",
+    "previousTrackID": 8008
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_167.opus",
+    "nextTrackID": 8010
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_168.opus",
+    "previousTrackID": 8035
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_169.opus",
+    "previousTrackID": 8007
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_170.opus",
+    "nextTrackID": 8004
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_172.opus",
+    "nextTrackID": 8006
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_174.opus",
+    "nextTrackID": 8016
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_176.opus",
+    "nextTrackID": 8035
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_177.opus",
+    "previousTrackID": 8032
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_178.opus",
+    "previousTrackID": 8010
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_179.opus",
+    "nextTrackID": 8050
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_180.opus",
+    "nextTrackID": 8052
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_181.opus",
+    "nextTrackID": 8053
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_184.opus",
+    "nextTrackID": 8054
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_186.opus",
+    "previousTrackID": 8050
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_187.opus",
+    "previousTrackID": 8049
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_190.opus",
+    "nextTrackID": 8050
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_191.opus",
+    "previousTrackID": 8052
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_192.opus",
+    "nextTrackID": 8048
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_193.opus",
+    "previousTrackID": 8046
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_194.opus",
+    "nextTrackID": 8046
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_197.opus",
+    "nextTrackID": 8055
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_198.opus",
+    "previousTrackID": 8045
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_199.opus",
+    "nextTrackID": 8045
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_201.opus",
+    "nextTrackID": 8056
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_202.opus",
+    "nextTrackID": 8049
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_203.opus",
+    "previousTrackID": 8048
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_205.opus",
+    "nextTrackID": 8052
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_206.opus",
+    "previousTrackID": 8054
+  },
+  {
+    "station": "st_1b3219000",
+    "clip": "stations/st_1b3219000/dj_general/dj_general_207.opus",
+    "previousTrackID": 8052
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_000.opus",
+    "nextTrackID": 1226
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_003.opus",
+    "nextTrackID": 1220
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_004.opus",
+    "nextTrackID": 1208
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_005.opus",
+    "beforeCommercials": true
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_006.opus",
+    "nextTrackID": 1215
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_007.opus",
+    "nextTrackID": 1219
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_008.opus",
+    "nextTrackID": 1222
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_009.opus",
+    "nextTrackID": 1229
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_011.opus",
+    "nextTrackID": 1222
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_012.opus",
+    "previousTrackID": 1219
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_013.opus",
+    "nextTrackID": 1209
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_014.opus",
+    "nextTrackID": 1230
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_015.opus",
+    "beforeCommercials": true
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_016.opus",
+    "beforeCommercials": true
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_017.opus",
+    "previousTrackID": 1227
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_018.opus",
+    "nextTrackID": 1218
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_019.opus",
+    "nextTrackID": 1234
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_020.opus",
+    "beforeCommercials": true
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_022.opus",
+    "previousTrackID": 1225
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_024.opus",
+    "nextTrackID": 1213
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_026.opus",
+    "beforeCommercials": true
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_028.opus",
+    "nextTrackID": 1214
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_029.opus",
+    "previousTrackID": 1223
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_031.opus",
+    "nextTrackID": 1220
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_032.opus",
+    "nextTrackID": 1203
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_033.opus",
+    "beforeCommercials": true
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_034.opus",
+    "nextTrackID": 1222
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_036.opus",
+    "nextTrackID": 1241
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_038.opus",
+    "nextTrackID": 1237
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_041.opus",
+    "beforeCommercials": true
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_042.opus",
+    "nextTrackID": 1225
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_044.opus",
+    "nextTrackID": 1209
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_047.opus",
+    "beforeCommercials": true
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_049.opus",
+    "nextTrackID": 1206
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_051.opus",
+    "nextTrackID": 1203
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_053.opus",
+    "beforeCommercials": true
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_054.opus",
+    "previousTrackID": 1229
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_055.opus",
+    "nextTrackID": 1215
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_056.opus",
+    "nextTrackID": 1214
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_057.opus",
+    "previousTrackID": 1207
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_058.opus",
+    "nextTrackID": 1208
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_059.opus",
+    "nextTrackID": 1213
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_060.opus",
+    "nextTrackID": 1219
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_061.opus",
+    "nextTrackID": 1241
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_062.opus",
+    "previousTrackID": 1201
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_064.opus",
+    "nextTrackID": 1211
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_066.opus",
+    "nextTrackID": 1238
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_068.opus",
+    "previousTrackID": 1215
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_069.opus",
+    "nextTrackID": 1215
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_071.opus",
+    "nextTrackID": 1226
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_073.opus",
+    "nextTrackID": 1230
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_074.opus",
+    "beforeCommercials": true
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_075.opus",
+    "nextTrackID": 1229
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_076.opus",
+    "previousTrackID": 1211
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_077.opus",
+    "nextTrackID": 1220
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_078.opus",
+    "previousTrackID": 1234
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_079.opus",
+    "previousTrackID": 1237
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_080.opus",
+    "previousTrackID": 1241
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_082.opus",
+    "beforeCommercials": true
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_084.opus",
+    "previousTrackID": 1238
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_085.opus",
+    "nextTrackID": 1222
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_086.opus",
+    "beforeCommercials": true
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_087.opus",
+    "nextTrackID": 1241
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_088.opus",
+    "nextTrackID": 1215
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_089.opus",
+    "nextTrackID": 1227
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_090.opus",
+    "nextTrackID": 1201
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_091.opus",
+    "nextTrackID": 1226
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_093.opus",
+    "previousTrackID": 1206
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_094.opus",
+    "nextTrackID": 1209
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_095.opus",
+    "nextTrackID": 1214
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_098.opus",
+    "beforeCommercials": true
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_099.opus",
+    "nextTrackID": 1203
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_100.opus",
+    "beforeCommercials": true
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_102.opus",
+    "beforeCommercials": true
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_103.opus",
+    "nextTrackID": 1203
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_104.opus",
+    "nextTrackID": 1207
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_106.opus",
+    "nextTrackID": 1223
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_107.opus",
+    "nextTrackID": 1218
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_109.opus",
+    "nextTrackID": 1234
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_110.opus",
+    "nextTrackID": 1225
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_111.opus",
+    "previousTrackID": 1220
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_112.opus",
+    "previousTrackID": 1224
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_113.opus",
+    "nextTrackID": 1230
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_115.opus",
+    "previousTrackID": 1213
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_116.opus",
+    "nextTrackID": 1206
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_117.opus",
+    "nextTrackID": 1211
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_118.opus",
+    "nextTrackID": 1218
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_119.opus",
+    "nextTrackID": 1238
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_121.opus",
+    "beforeCommercials": true
+  },
+  {
+    "station": "st_1dec2e000",
+    "clip": "stations/st_1dec2e000/dj_general/dj_general_123.opus",
+    "nextTrackID": 1224
+  }
+]

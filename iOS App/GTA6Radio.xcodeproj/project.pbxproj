@@ -1,0 +1,267 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		100000000000000000000001 /* RadioApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000001 /* RadioApp.swift */; };
+		100000000000000000000002 /* RadioModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000002 /* RadioModels.swift */; };
+		100000000000000000000003 /* RadioLibraryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000003 /* RadioLibraryStore.swift */; };
+		100000000000000000000004 /* RadioScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000004 /* RadioScheduler.swift */; };
+		100000000000000000000005 /* RadioPlaybackModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000005 /* RadioPlaybackModel.swift */; };
+		100000000000000000000006 /* radio_rules.json in Resources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000006 /* radio_rules.json */; };
+		100000000000000000000007 /* station_names.json in Resources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000007 /* station_names.json */; };
+		100000000000000000000008 /* station_info.json in Resources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000008 /* station_info.json */; };
+		100000000000000000000009 /* dj_track_cues.json in Resources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000000B /* dj_track_cues.json */; };
+		10000000000000000000000A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000000C /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		200000000000000000000001 /* RadioApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RadioApp.swift; sourceTree = "<group>"; };
+		200000000000000000000002 /* RadioModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RadioModels.swift; sourceTree = "<group>"; };
+		200000000000000000000003 /* RadioLibraryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RadioLibraryStore.swift; sourceTree = "<group>"; };
+		200000000000000000000004 /* RadioScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RadioScheduler.swift; sourceTree = "<group>"; };
+		200000000000000000000005 /* RadioPlaybackModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RadioPlaybackModel.swift; sourceTree = "<group>"; };
+		200000000000000000000006 /* radio_rules.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = radio_rules.json; sourceTree = "<group>"; };
+		200000000000000000000007 /* station_names.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = station_names.json; sourceTree = "<group>"; };
+		200000000000000000000008 /* station_info.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = station_info.json; sourceTree = "<group>"; };
+		200000000000000000000009 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		20000000000000000000000A /* GTA6Radio.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GTA6Radio.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		20000000000000000000000B /* dj_track_cues.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = dj_track_cues.json; sourceTree = "<group>"; };
+		20000000000000000000000C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		300000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		400000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				400000000000000000000002 /* GTA6Radio */,
+				400000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		400000000000000000000002 /* GTA6Radio */ = {
+			isa = PBXGroup;
+			children = (
+				200000000000000000000001 /* RadioApp.swift */,
+				200000000000000000000002 /* RadioModels.swift */,
+				200000000000000000000003 /* RadioLibraryStore.swift */,
+				200000000000000000000004 /* RadioScheduler.swift */,
+				200000000000000000000005 /* RadioPlaybackModel.swift */,
+				200000000000000000000009 /* Info.plist */,
+				20000000000000000000000C /* Assets.xcassets */,
+				400000000000000000000004 /* Resources */,
+			);
+			path = GTA6Radio;
+			sourceTree = "<group>";
+		};
+		400000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				20000000000000000000000A /* GTA6Radio.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		400000000000000000000004 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				200000000000000000000006 /* radio_rules.json */,
+				200000000000000000000007 /* station_names.json */,
+				200000000000000000000008 /* station_info.json */,
+				20000000000000000000000B /* dj_track_cues.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		500000000000000000000001 /* GTA6Radio */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 700000000000000000000002 /* Build configuration list for PBXNativeTarget "GTA6Radio" */;
+			buildPhases = (
+				300000000000000000000002 /* Sources */,
+				300000000000000000000001 /* Frameworks */,
+				300000000000000000000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GTA6Radio;
+			productName = GTA6Radio;
+			productReference = 20000000000000000000000A /* GTA6Radio.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		600000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 2720;
+				TargetAttributes = {
+					500000000000000000000001 = {
+						CreatedOnToolsVersion = 27.2;
+					};
+				};
+			};
+			buildConfigurationList = 700000000000000000000001 /* Build configuration list for PBXProject "GTA6Radio" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 400000000000000000000001;
+			productRefGroup = 400000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				500000000000000000000001 /* GTA6Radio */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		300000000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				100000000000000000000006 /* radio_rules.json in Resources */,
+				100000000000000000000007 /* station_names.json in Resources */,
+				100000000000000000000008 /* station_info.json in Resources */,
+				100000000000000000000009 /* dj_track_cues.json in Resources */,
+				10000000000000000000000A /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		300000000000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				100000000000000000000001 /* RadioApp.swift in Sources */,
+				100000000000000000000002 /* RadioModels.swift in Sources */,
+				100000000000000000000003 /* RadioLibraryStore.swift in Sources */,
+				100000000000000000000004 /* RadioScheduler.swift in Sources */,
+				100000000000000000000005 /* RadioPlaybackModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		800000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		800000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		800000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = B348WXH5H3;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = GTA6Radio/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.local.leonida-radio";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		800000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = B348WXH5H3;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = GTA6Radio/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.local.leonida-radio";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		700000000000000000000001 /* Build configuration list for PBXProject "GTA6Radio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				800000000000000000000001 /* Debug */,
+				800000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		700000000000000000000002 /* Build configuration list for PBXNativeTarget "GTA6Radio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				800000000000000000000003 /* Debug */,
+				800000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 600000000000000000000001 /* Project object */;
+}
