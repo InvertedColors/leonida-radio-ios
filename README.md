@@ -1,9 +1,9 @@
 # Vice City Radio for iPhone
 
-BETA VERSION
+may contain errors, SOMEONE WITH PAID LICENSE PLEASE UPLOAD TO APP STORE
 
 A native SwiftUI iPhone player for the extracted radio library in the parent folder. It works offline after the library has been copied onto the phone.
-Translated from Leonida Radio and will need library folder to get the radio and podcast media. Someone with paid license please add to App Store
+Translated from Leonida Radio and will need library folder to get the radio and podcast media.
 
 only addition is the dj_track_cues that tracks dj saying what song is coming up or what was playing before. WIP feature
 
